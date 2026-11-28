@@ -1,0 +1,181 @@
+{
+ "voice": "am_fenrir",
+ "speed": 1.15,
+ "scenes": {
+  "1": [
+   0.12,
+   4.557
+  ],
+  "2": [
+   5.257,
+   12.745
+  ],
+  "3": [
+   13.445,
+   18.077
+  ],
+  "4": [
+   18.777,
+   27.356
+  ],
+  "5": [
+   28.056,
+   34.011
+  ],
+  "6": [
+   34.711,
+   39.876
+  ],
+  "7": [
+   40.576,
+   52.485
+  ]
+ },
+ "sentences": [
+  {
+   "scene": 1,
+   "start": 0.12,
+   "end": 4.557
+  },
+  {
+   "scene": 2,
+   "start": 5.257,
+   "end": 12.745
+  },
+  {
+   "scene": 3,
+   "start": 13.445,
+   "end": 15.109
+  },
+  {
+   "scene": 3,
+   "start": 15.389,
+   "end": 18.077
+  },
+  {
+   "scene": 4,
+   "start": 18.777,
+   "end": 25.263
+  },
+  {
+   "scene": 4,
+   "start": 25.543,
+   "end": 27.356
+  },
+  {
+   "scene": 5,
+   "start": 28.056,
+   "end": 30.595
+  },
+  {
+   "scene": 5,
+   "start": 30.875,
+   "end": 34.011
+  },
+  {
+   "scene": 6,
+   "start": 34.711,
+   "end": 37.527
+  },
+  {
+   "scene": 6,
+   "start": 37.807,
+   "end": 39.876
+  },
+  {
+   "scene": 7,
+   "start": 40.576,
+   "end": 46.251
+  },
+  {
+   "scene": 7,
+   "start": 46.531,
+   "end": 50.179
+  },
+  {
+   "scene": 7,
+   "start": 50.459,
+   "end": 52.485
+  }
+ ],
+ "chunks": [
+  {
+   "scene": 1,
+   "start": 0.12,
+   "end": 4.557,
+   "text": "A science program for school kids helped create one of the biggest games on Earth."
+  },
+  {
+   "scene": 2,
+   "start": 5.257,
+   "end": 12.745,
+   "text": "In 1989, David Baszucki built Interactive Physics, software that let students run science experiments on a computer."
+  },
+  {
+   "scene": 3,
+   "start": 13.445,
+   "end": 15.109,
+   "text": "But the kids didn't stick to homework."
+  },
+  {
+   "scene": 3,
+   "start": 15.389,
+   "end": 18.077,
+   "text": "They crashed cars and knocked down towers, just for fun."
+  },
+  {
+   "scene": 4,
+   "start": 18.777,
+   "end": 25.263,
+   "text": "Baszucki noticed. In 2004, he and engineer Erik Cassel started a new project called DynaBlocks."
+  },
+  {
+   "scene": 4,
+   "start": 25.543,
+   "end": 27.356,
+   "text": "A world where players could build anything."
+  },
+  {
+   "scene": 5,
+   "start": 28.056,
+   "end": 30.595,
+   "text": "They renamed it Roblox. Robots, plus blocks."
+  },
+  {
+   "scene": 5,
+   "start": 30.875,
+   "end": 34.011,
+   "text": "It launched in 2006, and for years, growth was slow."
+  },
+  {
+   "scene": 6,
+   "start": 34.711,
+   "end": 37.527,
+   "text": "The secret? Players didn't just play games. They made them."
+  },
+  {
+   "scene": 6,
+   "start": 37.807,
+   "end": 39.876,
+   "text": "And some started earning real money doing it."
+  },
+  {
+   "scene": 7,
+   "start": 40.576,
+   "end": 46.251,
+   "text": "In 2021, Roblox went public, valued at about forty five billion dollars."
+  },
+  {
+   "scene": 7,
+   "start": 46.531,
+   "end": 50.179,
+   "text": "Today, around a hundred and thirty eight million people play every day."
+  },
+  {
+   "scene": 7,
+   "start": 50.459,
+   "end": 52.485,
+   "text": "All because some kids wanted to crash cars."
+  }
+ ]
+}

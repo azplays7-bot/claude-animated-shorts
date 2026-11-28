@@ -1,0 +1,782 @@
+[
+{
+"start": 0.0,
+"end": 0.3,
+"text": "A",
+"emph": false
+},
+{
+"start": 0.3,
+"end": 0.56,
+"text": "SCIENCE",
+"emph": false
+},
+{
+"start": 0.56,
+"end": 1.0,
+"text": "PROGRAM",
+"emph": false
+},
+{
+"start": 1.0,
+"end": 1.28,
+"text": "FOR",
+"emph": false
+},
+{
+"start": 1.28,
+"end": 1.6,
+"text": "SCHOOL",
+"emph": false
+},
+{
+"start": 1.6,
+"end": 2.02,
+"text": "KIDS",
+"emph": true
+},
+{
+"start": 2.02,
+"end": 2.34,
+"text": "HELPED",
+"emph": false
+},
+{
+"start": 2.34,
+"end": 2.72,
+"text": "CREATE",
+"emph": false
+},
+{
+"start": 2.72,
+"end": 3.0,
+"text": "ONE",
+"emph": false
+},
+{
+"start": 3.0,
+"end": 3.12,
+"text": "OF",
+"emph": false
+},
+{
+"start": 3.12,
+"end": 3.22,
+"text": "THE",
+"emph": false
+},
+{
+"start": 3.24,
+"end": 3.5,
+"text": "BIGGEST",
+"emph": true
+},
+{
+"start": 3.5,
+"end": 3.88,
+"text": "GAMES",
+"emph": false
+},
+{
+"start": 3.88,
+"end": 4.14,
+"text": "ON",
+"emph": false
+},
+{
+"start": 4.14,
+"end": 4.38,
+"text": "EARTH",
+"emph": false
+},
+{
+"start": 5.3,
+"end": 5.38,
+"text": "IN",
+"emph": false
+},
+{
+"start": 5.42,
+"end": 6.1,
+"text": "1989",
+"emph": false
+},
+{
+"start": 6.72,
+"end": 6.96,
+"text": "DAVID",
+"emph": false
+},
+{
+"start": 6.96,
+"end": 7.44,
+"text": "BASZUCKI",
+"emph": false
+},
+{
+"start": 7.44,
+"end": 7.74,
+"text": "BUILT",
+"emph": false
+},
+{
+"start": 7.74,
+"end": 8.4,
+"text": "INTERACTIVE",
+"emph": true
+},
+{
+"start": 8.4,
+"end": 8.8,
+"text": "PHYSICS",
+"emph": true
+},
+{
+"start": 9.28,
+"end": 9.52,
+"text": "SOFTWARE",
+"emph": false
+},
+{
+"start": 9.52,
+"end": 9.82,
+"text": "THAT",
+"emph": false
+},
+{
+"start": 9.82,
+"end": 10.0,
+"text": "LET",
+"emph": false
+},
+{
+"start": 10.0,
+"end": 10.42,
+"text": "STUDENTS",
+"emph": false
+},
+{
+"start": 10.42,
+"end": 10.7,
+"text": "RUN",
+"emph": false
+},
+{
+"start": 10.7,
+"end": 11.14,
+"text": "SCIENCE",
+"emph": false
+},
+{
+"start": 11.14,
+"end": 11.68,
+"text": "EXPERIMENTS",
+"emph": false
+},
+{
+"start": 11.68,
+"end": 12.04,
+"text": "ON",
+"emph": false
+},
+{
+"start": 12.04,
+"end": 12.16,
+"text": "A",
+"emph": false
+},
+{
+"start": 12.16,
+"end": 12.5,
+"text": "COMPUTER",
+"emph": false
+},
+{
+"start": 13.36,
+"end": 13.54,
+"text": "BUT",
+"emph": false
+},
+{
+"start": 13.54,
+"end": 13.64,
+"text": "THE",
+"emph": false
+},
+{
+"start": 13.66,
+"end": 13.84,
+"text": "KIDS",
+"emph": true
+},
+{
+"start": 13.84,
+"end": 14.16,
+"text": "DIDN'T",
+"emph": false
+},
+{
+"start": 14.16,
+"end": 14.36,
+"text": "STICK",
+"emph": false
+},
+{
+"start": 14.36,
+"end": 14.56,
+"text": "TO",
+"emph": false
+},
+{
+"start": 14.56,
+"end": 14.88,
+"text": "HOMEWORK",
+"emph": false
+},
+{
+"start": 15.44,
+"end": 15.5,
+"text": "THEY",
+"emph": false
+},
+{
+"start": 15.56,
+"end": 15.8,
+"text": "CRASHED",
+"emph": true
+},
+{
+"start": 15.8,
+"end": 16.14,
+"text": "CARS",
+"emph": true
+},
+{
+"start": 16.14,
+"end": 16.38,
+"text": "AND",
+"emph": false
+},
+{
+"start": 16.38,
+"end": 16.56,
+"text": "KNOCKED",
+"emph": false
+},
+{
+"start": 16.56,
+"end": 16.82,
+"text": "DOWN",
+"emph": false
+},
+{
+"start": 16.82,
+"end": 17.18,
+"text": "TOWERS",
+"emph": true
+},
+{
+"start": 17.18,
+"end": 17.46,
+"text": "JUST",
+"emph": false
+},
+{
+"start": 17.46,
+"end": 17.7,
+"text": "FOR",
+"emph": false
+},
+{
+"start": 17.7,
+"end": 17.94,
+"text": "FUN",
+"emph": true
+},
+{
+"start": 18.88,
+"end": 19.2,
+"text": "BASZUCKI",
+"emph": false
+},
+{
+"start": 19.2,
+"end": 19.62,
+"text": "NOTICED",
+"emph": false
+},
+{
+"start": 20.06,
+"end": 20.1,
+"text": "IN",
+"emph": false
+},
+{
+"start": 20.18,
+"end": 20.92,
+"text": "2004",
+"emph": false
+},
+{
+"start": 21.24,
+"end": 21.36,
+"text": "HE",
+"emph": false
+},
+{
+"start": 21.36,
+"end": 21.54,
+"text": "AND",
+"emph": false
+},
+{
+"start": 21.54,
+"end": 22.0,
+"text": "ENGINEER",
+"emph": false
+},
+{
+"start": 22.0,
+"end": 22.36,
+"text": "ERIK",
+"emph": false
+},
+{
+"start": 22.36,
+"end": 22.74,
+"text": "CASSEL",
+"emph": false
+},
+{
+"start": 22.74,
+"end": 23.16,
+"text": "STARTED",
+"emph": false
+},
+{
+"start": 23.16,
+"end": 23.32,
+"text": "A",
+"emph": false
+},
+{
+"start": 23.32,
+"end": 23.46,
+"text": "NEW",
+"emph": false
+},
+{
+"start": 23.46,
+"end": 23.9,
+"text": "PROJECT",
+"emph": false
+},
+{
+"start": 23.9,
+"end": 24.26,
+"text": "CALLED",
+"emph": false
+},
+{
+"start": 24.26,
+"end": 24.68,
+"text": "DYNABLOCKS",
+"emph": true
+},
+{
+"start": 24.96,
+"end": 25.6,
+"text": "A",
+"emph": false
+},
+{
+"start": 25.6,
+"end": 25.78,
+"text": "WORLD",
+"emph": false
+},
+{
+"start": 25.78,
+"end": 26.0,
+"text": "WHERE",
+"emph": false
+},
+{
+"start": 26.0,
+"end": 26.3,
+"text": "PLAYERS",
+"emph": false
+},
+{
+"start": 26.3,
+"end": 26.56,
+"text": "COULD",
+"emph": false
+},
+{
+"start": 26.56,
+"end": 26.76,
+"text": "BUILD",
+"emph": false
+},
+{
+"start": 26.76,
+"end": 27.2,
+"text": "ANYTHING",
+"emph": true
+},
+{
+"start": 28.08,
+"end": 28.16,
+"text": "THEY",
+"emph": false
+},
+{
+"start": 28.2,
+"end": 28.48,
+"text": "RENAMED",
+"emph": false
+},
+{
+"start": 28.48,
+"end": 28.68,
+"text": "IT",
+"emph": false
+},
+{
+"start": 28.68,
+"end": 29.12,
+"text": "ROBLOX",
+"emph": true
+},
+{
+"start": 29.38,
+"end": 29.66,
+"text": "ROBOTS",
+"emph": true
+},
+{
+"start": 29.66,
+"end": 30.02,
+"text": "PLUS",
+"emph": false
+},
+{
+"start": 30.02,
+"end": 30.36,
+"text": "BLOCKS",
+"emph": true
+},
+{
+"start": 30.9,
+"end": 30.98,
+"text": "IT",
+"emph": false
+},
+{
+"start": 31.02,
+"end": 31.18,
+"text": "LAUNCHED",
+"emph": false
+},
+{
+"start": 31.18,
+"end": 31.38,
+"text": "IN",
+"emph": false
+},
+{
+"start": 31.38,
+"end": 32.0,
+"text": "2006",
+"emph": false
+},
+{
+"start": 32.44,
+"end": 32.48,
+"text": "AND",
+"emph": false
+},
+{
+"start": 32.56,
+"end": 32.62,
+"text": "FOR",
+"emph": false
+},
+{
+"start": 32.68,
+"end": 32.94,
+"text": "YEARS",
+"emph": false
+},
+{
+"start": 33.2,
+"end": 33.28,
+"text": "GROWTH",
+"emph": false
+},
+{
+"start": 33.32,
+"end": 33.52,
+"text": "WAS",
+"emph": false
+},
+{
+"start": 33.52,
+"end": 33.84,
+"text": "SLOW",
+"emph": true
+},
+{
+"start": 34.72,
+"end": 34.84,
+"text": "THE",
+"emph": false
+},
+{
+"start": 34.84,
+"end": 35.18,
+"text": "SECRET",
+"emph": true
+},
+{
+"start": 35.38,
+"end": 35.62,
+"text": "PLAYERS",
+"emph": false
+},
+{
+"start": 35.62,
+"end": 35.92,
+"text": "DIDN'T",
+"emph": false
+},
+{
+"start": 35.92,
+"end": 36.14,
+"text": "JUST",
+"emph": false
+},
+{
+"start": 36.14,
+"end": 36.38,
+"text": "PLAY",
+"emph": false
+},
+{
+"start": 36.38,
+"end": 36.72,
+"text": "GAMES",
+"emph": false
+},
+{
+"start": 36.88,
+"end": 36.98,
+"text": "THEY",
+"emph": false
+},
+{
+"start": 37.0,
+"end": 37.18,
+"text": "MADE",
+"emph": true
+},
+{
+"start": 37.18,
+"end": 37.42,
+"text": "THEM",
+"emph": false
+},
+{
+"start": 37.82,
+"end": 37.9,
+"text": "AND",
+"emph": false
+},
+{
+"start": 37.94,
+"end": 38.04,
+"text": "SOME",
+"emph": false
+},
+{
+"start": 38.06,
+"end": 38.38,
+"text": "STARTED",
+"emph": false
+},
+{
+"start": 38.38,
+"end": 38.64,
+"text": "EARNING",
+"emph": false
+},
+{
+"start": 38.64,
+"end": 38.98,
+"text": "REAL",
+"emph": false
+},
+{
+"start": 38.98,
+"end": 39.24,
+"text": "MONEY",
+"emph": true
+},
+{
+"start": 39.24,
+"end": 39.52,
+"text": "DOING",
+"emph": false
+},
+{
+"start": 39.52,
+"end": 39.84,
+"text": "IT",
+"emph": false
+},
+{
+"start": 40.58,
+"end": 40.7,
+"text": "IN",
+"emph": false
+},
+{
+"start": 40.7,
+"end": 41.66,
+"text": "2021",
+"emph": false
+},
+{
+"start": 42.28,
+"end": 42.64,
+"text": "ROBLOX",
+"emph": true
+},
+{
+"start": 42.64,
+"end": 42.88,
+"text": "WENT",
+"emph": false
+},
+{
+"start": 42.88,
+"end": 43.3,
+"text": "PUBLIC",
+"emph": true
+},
+{
+"start": 43.68,
+"end": 43.92,
+"text": "VALUED",
+"emph": false
+},
+{
+"start": 43.92,
+"end": 44.24,
+"text": "AT",
+"emph": false
+},
+{
+"start": 44.24,
+"end": 44.46,
+"text": "ABOUT",
+"emph": false
+},
+{
+"start": 44.46,
+"end": 46.4,
+"text": "$45 BILLION",
+"emph": true
+},
+{
+"start": 46.4,
+"end": 46.8,
+"text": "TODAY",
+"emph": false
+},
+{
+"start": 47.04,
+"end": 47.26,
+"text": "AROUND",
+"emph": false
+},
+{
+"start": 47.26,
+"end": 48.7,
+"text": "138 MILLION",
+"emph": true
+},
+{
+"start": 48.7,
+"end": 49.1,
+"text": "PEOPLE",
+"emph": false
+},
+{
+"start": 49.1,
+"end": 49.48,
+"text": "PLAY",
+"emph": false
+},
+{
+"start": 49.48,
+"end": 49.78,
+"text": "EVERY",
+"emph": true
+},
+{
+"start": 49.78,
+"end": 50.14,
+"text": "DAY",
+"emph": true
+},
+{
+"start": 50.52,
+"end": 50.6,
+"text": "ALL",
+"emph": false
+},
+{
+"start": 50.64,
+"end": 50.78,
+"text": "BECAUSE",
+"emph": false
+},
+{
+"start": 50.78,
+"end": 51.0,
+"text": "SOME",
+"emph": false
+},
+{
+"start": 51.0,
+"end": 51.22,
+"text": "KIDS",
+"emph": true
+},
+{
+"start": 51.22,
+"end": 51.52,
+"text": "WANTED",
+"emph": false
+},
+{
+"start": 51.52,
+"end": 51.68,
+"text": "TO",
+"emph": false
+},
+{
+"start": 51.68,
+"end": 51.9,
+"text": "CRASH",
+"emph": false
+},
+{
+"start": 51.9,
+"end": 52.34,
+"text": "CARS",
+"emph": true
+}
+]

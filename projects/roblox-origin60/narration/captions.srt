@@ -1,0 +1,52 @@
+1
+00:00:00,120 --> 00:00:04,557
+A science program for school kids helped create one of the biggest games on Earth.
+
+2
+00:00:05,257 --> 00:00:12,745
+In 1989, David Baszucki built Interactive Physics, software that let students run science experiments on a computer.
+
+3
+00:00:13,445 --> 00:00:15,109
+But the kids didn't stick to homework.
+
+4
+00:00:15,389 --> 00:00:18,077
+They crashed cars and knocked down towers, just for fun.
+
+5
+00:00:18,777 --> 00:00:25,263
+Baszucki noticed. In 2004, he and engineer Erik Cassel started a new project called DynaBlocks.
+
+6
+00:00:25,543 --> 00:00:27,356
+A world where players could build anything.
+
+7
+00:00:28,056 --> 00:00:30,595
+They renamed it Roblox. Robots, plus blocks.
+
+8
+00:00:30,875 --> 00:00:34,011
+It launched in 2006, and for years, growth was slow.
+
+9
+00:00:34,711 --> 00:00:37,527
+The secret? Players didn't just play games. They made them.
+
+10
+00:00:37,807 --> 00:00:39,876
+And some started earning real money doing it.
+
+11
+00:00:40,576 --> 00:00:46,251
+In 2021, Roblox went public, valued at about forty five billion dollars.
+
+12
+00:00:46,531 --> 00:00:50,179
+Today, around a hundred and thirty eight million people play every day.
+
+13
+00:00:50,459 --> 00:00:52,485
+All because some kids wanted to crash cars.
+
