@@ -154,7 +154,7 @@ export class World {
 
   // ------------------------------------------------------------------ the blocky build-world
   buildSandbox(R: THREE.Group) {
-    const studs = rep(canvas(128, 128, (g) => { g.fillStyle = "#4caf3a"; g.fillRect(0, 0, 128, 128); for (const [x, y] of [[32, 32], [96, 32], [32, 96], [96, 96]]) { g.fillStyle = "#3a8f2c"; g.beginPath(); g.arc(x + 3, y + 4, 18, 0, 7); g.fill(); g.fillStyle = "#5cc44a"; g.beginPath(); g.arc(x, y, 17, 0, 7); g.fill(); g.fillStyle = "rgba(255,255,255,0.25)"; g.beginPath(); g.arc(x - 5, y - 6, 6, 0, 7); g.fill(); } }), 60, 60);
+    const studs = rep(canvas(128, 128, (g) => { g.fillStyle = "#3f9a30"; g.fillRect(0, 0, 128, 128); for (const [x, y] of [[32, 32], [96, 32], [32, 96], [96, 96]]) { g.fillStyle = "#3a8f2c"; g.beginPath(); g.arc(x + 3, y + 4, 18, 0, 7); g.fill(); g.fillStyle = "#4cae3c"; g.beginPath(); g.arc(x, y, 17, 0, 7); g.fill(); g.fillStyle = "rgba(255,255,255,0.25)"; g.beginPath(); g.arc(x - 5, y - 6, 6, 0, 7); g.fill(); } }), 60, 60);
     put(R, new THREE.PlaneGeometry(120, 120), MP("#ffffff", 0.5, { map: studs, clearcoat: 0.2 }), 0, 0, 0, { rx: -Math.PI / 2, cast: false });
     sky(R, [0.25, 0.55, 0.95], [0.78, 0.9, 1.0]);
     // distant scenery: block trees, block hills, a block skyline
@@ -192,15 +192,15 @@ export class World {
     const n = 700, rr = rng(77);
     const torso = new THREE.InstancedMesh(rbox(0.56, 0.6, 0.3, 0.03), M("#ffffff", 0.55), n), hd = new THREE.InstancedMesh(rbox(0.34, 0.32, 0.34, 0.06), M("#f5cd3c", 0.5), n), legs = new THREE.InstancedMesh(rbox(0.54, 0.66, 0.28, 0.03), M("#ffffff", 0.6), n);
     const mm = new THREE.Matrix4(), q = new THREE.Quaternion(), one = V3(1, 1, 1);
-    for (let i = 0; i < n; i++) { const x = (rr() - 0.5) * 34, z = -2 - rr() * 30; const ry = (rr() - 0.5) * 1.2; q.setFromAxisAngle(V3(0, 1, 0), ry);
+    for (let i = 0; i < n; i++) { let x = (rr() - 0.5) * 34, z = -2 - rr() * 30; if (z > -7.5 && Math.abs(x) < 6.5) { x = (x < 0 ? -1 : 1) * (6.5 + rr() * 10); } const ry = (rr() - 0.5) * 1.2; q.setFromAxisAngle(V3(0, 1, 0), ry);
       mm.compose(V3(x, 0.96, z), q, one); torso.setMatrixAt(i, mm); torso.setColorAt(i, new THREE.Color(cols[Math.floor(rr() * cols.length)]));
       mm.compose(V3(x, 1.42, z), q, one); hd.setMatrixAt(i, mm); hd.setColorAt(i, new THREE.Color(["#f5cd3c", "#e8b58f", "#a8714f", "#f1c7a2"][Math.floor(rr() * 4)]));
       mm.compose(V3(x, 0.33, z), q, one); legs.setMatrixAt(i, mm); legs.setColorAt(i, new THREE.Color(["#2a3a8a", "#1a1a22", "#4a6a2a", "#5a3a2a"][Math.floor(rr() * 4)])); }
     for (const m of [torso, hd, legs]) { m.castShadow = true; m.count = 0; R.add(m); this.crowd.push(m); }
     // four hero players
     this.heroes = [new Blox(R, "#2a6aff", "#1a1a22"), new Blox(R, "#e2231a", "#2a3a8a", "#e8b58f", "#1a1a1a"), new Blox(R, "#1aa85a", "#5a3a2a", "#a8714f"), new Blox(R, "#ff8a20", "#2a3a8a", "#f5cd3c", "#8a3ad8")];
-    R.add(new THREE.HemisphereLight("#cfe4ff", "#4a6a3a", 0.9));
-    const sun = new THREE.DirectionalLight("#fff4e0", 3.2); sun.position.set(-8, 14, 9); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -12, right: 12, top: 12, bottom: -12, near: 1, far: 50 }); sun.shadow.bias = -0.0005; R.add(sun, sun.target); sun.target.position.set(0, 0, -4);
+    R.add(new THREE.HemisphereLight("#cfe4ff", "#4a6a3a", 0.6));
+    const sun = new THREE.DirectionalLight("#fff4e0", 2.5); sun.position.set(-8, 14, 9); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -12, right: 12, top: 12, bottom: -12, near: 1, far: 50 }); sun.shadow.bias = -0.0005; R.add(sun, sun.target); sun.target.position.set(0, 0, -4);
   }
 
   // ------------------------------------------------------------------ TV news desk

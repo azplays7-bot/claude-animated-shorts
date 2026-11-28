@@ -108,7 +108,7 @@ const sign = (W: World, s: string, sub = "", bg = "#e2231a") => (W.sbSign.emissi
 
 const SHOTS: Shot[] = [
   // 1a. a 1980s computer lab: a science program for school kids
-  { a: 0, b: w("HELPED") - 0.25, set: "lab", keys: [[0, V(0.4, 1.9, 3.2), V(0, 1.4, -2.2), 48], [1, V(0.15, 1.55, 1.3), V(0, 1.35, -2.4), 46]],
+  { a: 0, b: w("HELPED") - 0.25, set: "lab", keys: [[0, V(0.4, 1.7, 3.4), V(0, 1.45, -2.4), 48], [1, V(0.15, 1.4, 1.7), V(0, 1.45, -2.6), 48]],
     act: ({ t, place, W }) => {
       W.board.map = CHALK([["SCIENCE CLASS", 120, "#f4f2ec"], ["1989", 80, YEL]]);
       W.labMons.forEach((m, i) => (m.emissiveMap = crtTex("INTERACTIVE", "PHYSICS", "ramp", Math.round(((t * 40 + i * 30) % 120)))));
@@ -121,23 +121,23 @@ const SHOTS: Shot[] = [
       hero(W, 0, -0.9, 0.6, 0.2, t, { wave: true }); hero(W, 1, 0.9, 0.4, -0.2, t, { cheer: true, jump: Math.abs(Math.sin(t * 6)) * 0.3 });
     } },
   // 2a. 1989: David Baszucki builds Interactive Physics
-  { a: S(2), b: w("SOFTWARE") - 0.3, set: "office", keys: [[0, V(-0.2, 1.9, 2.6), V(-0.7, 1.4, -2.6), 46], [1, V(-0.5, 1.6, 1.0), V(-0.9, 1.3, -2.6), 44]],
+  { a: S(2), b: w("SOFTWARE") - 0.3, set: "office", keys: [[0, V(0.3, 1.9, 2.8), V(0.0, 1.6, -3.0), 48], [1, V(0.0, 1.7, 1.7), V(-0.1, 1.5, -3.0), 46]],
     act: ({ t, place, W }) => {
       W.wb.emissiveMap = W.wb.map = pick(t, [[0, WB([["1989", 170, "#e2231a"]])], [w("INTERACTIVE") - 0.1, WB([["INTERACTIVE", 120, "#1a1a1a"], ["PHYSICS", 120, "#e2231a"]])]]);
       W.mon.emissiveMap = crtTex("INTERACTIVE", "PHYSICS", "ramp", Math.round((t * 50) % 120));
       track(place("dave", -0.35, -1.75, -0.35), t, [{ t: 0, L: "rest", R: "rest", mouth: "smile", yaw: -0.5 }, { t: w("BASZUCKI") - 0.1, L: "rest", R: "wave", mouth: "grin", yaw: 0 }, { t: w("INTERACTIVE"), L: "rest", R: "point", mouth: "talk", yaw: -0.6 }]);
     } },
   // 2b. students run experiments on the computer
-  { a: w("SOFTWARE") - 0.3, b: S(3), set: "lab", keys: [[0, V(-0.9, 1.6, 1.6), V(0, 1.35, -2.4), 44], [1, V(0.5, 1.55, 1.3), V(0, 1.4, -2.6), 44]],
+  { a: w("SOFTWARE") - 0.3, b: S(3), set: "lab", keys: [[0, V(-0.9, 1.45, 2.0), V(0, 1.45, -2.6), 48], [1, V(0.5, 1.4, 1.8), V(0, 1.5, -2.7), 48]],
     act: ({ t, place, W }) => {
       W.board.map = CHALK([["EXPERIMENT:", 90, "#f4f2ec"], ["GRAVITY", 130, YEL]]);
       W.labMons.forEach((m, i) => (m.emissiveMap = crtTex("EXPERIMENT", "GRAVITY", "ramp", Math.round(((t * 40 + i * 30) % 120)))));
       lab(t, place, false);
     } },
   // 3a. but the kids didn't stick to homework
-  { a: S(3), b: w("THEY") - 0.25, set: "lab", keys: [[0, V(0.6, 1.55, 1.2), V(0, 1.35, -2.4), 42], [1, V(0.1, 1.45, 0.75), V(0, 1.4, -2.4), 40]],
+  { a: S(3), b: w("THEY") - 0.25, set: "lab", keys: [[0, V(0.6, 1.45, 1.9), V(0, 1.5, -2.6), 48], [1, V(0.1, 1.4, 1.4), V(0, 1.5, -2.6), 46]],
     act: ({ t, place, W }) => {
-      W.board.map = pick(t, [[0, CHALK([["HOMEWORK", 140, "#f4f2ec"]])], [w("HOMEWORK") - 0.1, CHALK([["HOMEWORK", 140, "#f4f2ec"], ["?!", 110, RED]])]]);
+      W.board.map = pick(t, [[0, CHALK([["HOMEWORK", 115, "#f4f2ec"]])], [w("HOMEWORK") - 0.1, CHALK([["HOMEWORK", 115, "#f4f2ec"], ["?!", 100, RED]])]]);
       W.labMons.forEach((m) => (m.emissiveMap = crtTex("CRASH!", "", "crash")));
       lab(t, place, true);
     } },
@@ -145,7 +145,7 @@ const SHOTS: Shot[] = [
   { a: w("THEY") - 0.25, b: S(4), set: "sandbox", keys: [[0, V(-4.5, 1.1, 3.0), V(-0.5, 0.9, -3.2), 46], [0.45, V(-2.6, 1.3, 2.6), V(0.4, 1.0, -3.2), 46], [1, V(-1.0, 2.2, 4.4), V(0.6, 0.8, -3.4), 50]],
     act: ({ t, W }) => {
       crash(W, t, w("TOWERS") - 0.35); sign(W, "CRASH TEST", "JUST FOR FUN", "#2a6aff");
-      const fun = t > w("TOWERS"); hero(W, 0, -2.0, -0.6, 0.6, t, { cheer: fun, jump: fun ? Math.abs(Math.sin(t * 7)) * 0.35 : 0 }); hero(W, 2, 2.6, -1.2, -0.7, t, { cheer: fun });
+      const fun = t > w("TOWERS"); hero(W, 0, -1.4, -5.4, 0.4, t, { cheer: fun, jump: fun ? Math.abs(Math.sin(t * 7)) * 0.35 : 0 }); hero(W, 2, 2.4, -5.6, -0.5, t, { cheer: fun });
     } },
   // 4a. 2004: Baszucki and Erik Cassel start DynaBlocks
   { a: S(4), b: w("A", 3) - 0.3, set: "office", keys: [[0, V(0.6, 2.0, 2.9), V(0.3, 1.6, -3.0), 48], [0.5, V(0.35, 1.75, 1.8), V(0.3, 1.5, -2.5), 46], [1, V(0.3, 1.6, 1.15), V(0.3, 1.4, -2.0), 46]],
@@ -164,7 +164,7 @@ const SHOTS: Shot[] = [
       hero(W, 0, -1.9, -2.6, 1.0, t, { build: true }); hero(W, 3, -4.9, -2.4, -0.9, t, { build: t < w("ANYTHING"), cheer: t > w("ANYTHING") + 0.3 });
     } },
   // 5. renamed Roblox: robots + blocks; launched 2006; growth was slow
-  { a: S(5), b: S(6), set: "office", keys: [[0, V(0.6, 1.8, 1.9), V(0.6, 1.75, -3.9), 46], [0.5, V(0.4, 1.75, 1.6), V(0.4, 1.6, -3.4), 46], [0.75, V(-0.4, 1.6, 0.6), V(-1.1, 1.15, -2.65), 44], [1, V(-0.6, 1.5, 0.2), V(-1.1, 1.1, -2.65), 42]],
+  { a: S(5), b: S(6), set: "office", keys: [[0, V(0.6, 1.8, 1.9), V(0.6, 1.75, -3.9), 46], [0.5, V(0.4, 1.75, 1.6), V(0.4, 1.6, -3.4), 46], [0.75, V(-1.1, 1.6, 0.6), V(-1.1, 1.15, -2.65), 44], [1, V(-1.4, 1.5, 0.1), V(-1.1, 1.1, -2.65), 42]],
     act: ({ t, place, W }) => {
       W.wb.emissiveMap = W.wb.map = pick(t, [[0, WB([["ROBLOX", 190, "#e2231a"]])], [w("ROBOTS") - 0.1, WB([["ROBOTS", 110, "#1a1a1a"], ["+ BLOCKS", 110, "#2a6aff"], ["= ROBLOX", 120, "#e2231a"]])], [w("2006") - 0.1, WB([["LAUNCH", 110, "#1a1a1a"], ["2006", 170, "#e2231a"]])]]);
       W.mon.emissiveMap = crtTex(t > w("2006") ? "PLAYERS" : "ROBLOX", t > w("2006") ? "GROWTH: SLOW" : "BETA", t > w("2006") ? "graph" : "none", Math.round(ss(w("YEARS"), w("SLOW") + 1.0, t) * 20) / 50);
@@ -175,18 +175,19 @@ const SHOTS: Shot[] = [
   // 6. the secret: players made the games, and some earned real money
   { a: S(6), b: S(7), set: "sandbox", keys: [[0, V(1.0, 1.6, 2.6), V(2.6, 1.8, -5.0), 46], [0.5, V(0.6, 2.4, 1.6), V(3.2, 2.6, -8.0), 48], [1, V(-0.4, 1.9, 2.6), V(1.6, 1.6, -4.0), 48]],
     act: ({ t, W }) => {
+      W.tower.forEach((b) => (b.m.visible = false)); W.signG.position.x = 3.0;
       sign(W, ...pick(t, [[0, ["THE SECRET?", ""] as [string, string]], [w("MADE") - 0.1, ["MADE BY PLAYERS", ""] as [string, string]], [w("MONEY") - 0.15, ["REAL MONEY", "FOR PLAYER CREATORS"] as [string, string]]]), "#8a3ad8");
       // a hero hops along the obstacle course
       const hop = Math.min(6, Math.max(0, (t - S(6) - 0.3) * 1.3)), i = Math.floor(hop), f = hop - i;
       const pt = (k: number) => V(3.2 + Math.sin(k * 1.3) * 1.2, 0.6 + k * 0.45, -5.0 - k * 0.9);
       const a = pt(i), b = pt(Math.min(6, i + 1)), pp = a.clone().lerp(b, f); pp.y += Math.sin(Math.PI * f) * 0.7;
       const h = hero(W, 1, pp.x, pp.z, Math.PI * 0.9, t, { walk: f * 6 }); h.root.position.y = pp.y;
-      hero(W, 0, 0.9, -1.2, -0.4, t, { build: t < w("MONEY"), cheer: t > w("MONEY") });
-      hero(W, 2, 2.4, -0.6, -0.9, t, { wave: t > w("MADE") });
+      hero(W, 0, 1.4, -3.2, -0.3, t, { build: t < w("MONEY"), cheer: t > w("MONEY") });
+      hero(W, 2, 0.2, -3.8, 0.4, t, { wave: t > w("MADE") });
       // coins pop up around the creators
       const m0 = w("MONEY") - 0.1; W.coins.count = t > m0 ? 80 : 0;
       const M4 = new THREE.Matrix4(), q = new THREE.Quaternion(); const r = rng(9);
-      for (let k = 0; k < 80; k++) { const d = t - m0 - r() * 0.8; const x = 0.9 + (r() - 0.5) * 3.4, z = -1.2 + (r() - 0.5) * 2.4; const y = d > 0 ? Math.max(0.1, 0.2 + 5.5 * d - 4.9 * d * d) + 1.2 : -5; q.setFromEuler(new THREE.Euler(Math.PI / 2, t * 4 + k, 0)); M4.compose(V(x, y, z), q, V(1, 1, 1)); W.coins.setMatrixAt(k, M4); }
+      for (let k = 0; k < 80; k++) { const d = t - m0 - r() * 0.8; const x = 1.6 + (r() - 0.5) * 2.6, z = -3.4 + (r() - 0.5) * 2.0; const y = d > 0 ? Math.max(0.1, 0.2 + 5.5 * d - 4.9 * d * d) + 1.2 : -5; q.setFromEuler(new THREE.Euler(Math.PI / 2, t * 4 + k, 0)); M4.compose(V(x, y, z), q, V(1, 1, 1)); W.coins.setMatrixAt(k, M4); }
       W.coins.instanceMatrix.needsUpdate = true;
     } },
   // 7a. 2021: Roblox goes public
@@ -208,17 +209,17 @@ const SHOTS: Shot[] = [
       crash(W, t, w("CRASH") + 0.15); crowd(W, 700);
       sign(W, ...pick(t, [[0, ["CRASH TEST", "JUST FOR FUN"] as [string, string]], [w("CRASH") + 1.6, ["BUILT BY PLAYERS", "SINCE 2006"] as [string, string]]]), "#2a6aff");
       const fun = t > w("CRASH") + 0.2;
-      hero(W, 0, -2.0, -0.6, 0.6, t, { cheer: fun, jump: fun ? Math.abs(Math.sin(t * 7)) * 0.35 : 0 }); hero(W, 2, 2.6, -1.2, -0.7, t, { cheer: fun }); hero(W, 1, -1.0, 0.6, 0.3, t, { wave: fun });
+      hero(W, 0, -1.4, -5.4, 0.4, t, { cheer: fun, jump: fun ? Math.abs(Math.sin(t * 7)) * 0.35 : 0 }); hero(W, 2, 2.4, -5.6, -0.5, t, { cheer: fun }); hero(W, 1, -2.8, -4.4, 0.6, t, { wave: fun });
     } },
 ];
 /** the lab: two kids behind the computer (which faces them), side computers + chalkboard visible */
 function lab(t: number, place: Ctx["place"], naughty: boolean) {
-  const k1 = place("kid1", -0.52, -2.25, 0.25), k2 = place("kid2", 0.52, -2.25, -0.25);
+  const k1 = place("kid1", -0.8, -2.2, 0.3), k2 = place("kid2", 0.8, -2.2, -0.3);
   if (!naughty) {
-    track(k1, t, [{ t: 0, L: "counter", R: "counter", mouth: "smile", pitch: 0.2, yaw: 0.3 }, { t: 7, L: "counter", R: "point", mouth: "talk", pitch: 0.1 }]);
-    track(k2, t, [{ t: 0, L: "rest", R: "rest", mouth: "smile", pitch: 0.2, yaw: -0.3 }, { t: 8, L: "rest", R: "rest", mouth: "o", pitch: 0.1, yaw: -0.4 }]);
+    track(k1, t, [{ t: 0, L: "counter", R: "counter", mouth: "smile", pitch: 0.0, yaw: 0.3 }, { t: 7, L: "counter", R: "point", mouth: "talk", pitch: 0.0 }]);
+    track(k2, t, [{ t: 0, L: "rest", R: "rest", mouth: "smile", pitch: 0.0, yaw: -0.3 }, { t: 8, L: "rest", R: "rest", mouth: "o", pitch: 0.0, yaw: -0.4 }]);
   } else {
-    track(k1, t, [{ t: 0, L: "counter", R: "counter", mouth: "flat", pitch: 0.2, yaw: 0.3 }, { t: w("HOMEWORK") - 0.3, L: "counter", R: "counter", mouth: "grin", brow: 1, yaw: -0.3 }]);
+    track(k1, t, [{ t: 0, L: "counter", R: "counter", mouth: "flat", pitch: 0.0, yaw: 0.3 }, { t: w("HOMEWORK") - 0.3, L: "counter", R: "counter", mouth: "grin", brow: 1, yaw: -0.3 }]);
     track(k2, t, [{ t: 0, L: "rest", R: "rest", mouth: "smile", yaw: -0.3 }, { t: w("HOMEWORK") - 0.3, L: "rest", R: "point", mouth: "laugh", yaw: 0.5 }]);
   }
 }
@@ -268,7 +269,7 @@ const Inner: React.FC = () => {
   const { W, C } = S; const O = SETS[s.set]; C_ = C;
   W.show(s.set);
   Object.values(C).forEach((c) => { c.root.visible = false; c.held.forEach((h) => h?.parent?.remove(h)); c.held = [null, null]; c.legs.forEach((l) => (l.rotation.x = 0)); c.root.rotation.set(0, 0, 0); });
-  W.tower.forEach((b) => { b.m.position.copy(b.p0); b.m.rotation.set(0, 0, 0); }); W.car.position.set(-30, 0, -3.2); W.house.forEach((b) => { b.m.visible = true; b.m.position.copy(b.p0); b.m.rotation.set(0, 0, 0); }); W.coins.count = 0; W.crowd.forEach((m) => (m.count = 0)); W.heroes.forEach((h) => (h.root.visible = false));
+  W.signG.position.x = 0; W.tower.forEach((b) => { b.m.visible = true; b.m.position.copy(b.p0); b.m.rotation.set(0, 0, 0); }); W.car.position.set(-30, 0, -3.2); W.house.forEach((b) => { b.m.visible = true; b.m.position.copy(b.p0); b.m.rotation.set(0, 0, 0); }); W.coins.count = 0; W.crowd.forEach((m) => (m.count = 0)); W.heroes.forEach((h) => (h.root.visible = false));
   const place = (k: string, x: number, z: number, ry: number, y = 0) => { const c = C[k]; c.root.visible = true; c.root.position.set(O.x + x, O.y + y, O.z + z); c.root.rotation.set(0, ry, 0); c.root.updateMatrixWorld(true); return c; };
   const hold = (c: Toon, k: number, obj: THREE.Object3D) => { c.held[k] = obj; c.root.add(obj); obj.visible = true; };
   const seat = (c: Toon, y: number) => { c.root.position.y = O.y + y - c.spec.legLen; c.legs.forEach((l) => (l.rotation.x = -Math.PI / 2)); };
