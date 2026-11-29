@@ -1,0 +1,192 @@
+{
+ "voice": "am_fenrir",
+ "speed": 1.15,
+ "scenes": {
+  "1": [
+   0.12,
+   6.904
+  ],
+  "2": [
+   7.754,
+   16.287
+  ],
+  "3": [
+   17.137,
+   21.084
+  ],
+  "4": [
+   21.934,
+   30.126
+  ],
+  "5": [
+   30.976,
+   35.861
+  ],
+  "6": [
+   36.711,
+   45.842
+  ],
+  "7": [
+   46.692,
+   51.684
+  ]
+ },
+ "sentences": [
+  {
+   "scene": 1,
+   "start": 0.12,
+   "end": 4.963
+  },
+  {
+   "scene": 1,
+   "start": 5.283,
+   "end": 6.904
+  },
+  {
+   "scene": 2,
+   "start": 7.754,
+   "end": 13.258
+  },
+  {
+   "scene": 2,
+   "start": 13.578,
+   "end": 16.287
+  },
+  {
+   "scene": 3,
+   "start": 17.137,
+   "end": 19.591
+  },
+  {
+   "scene": 3,
+   "start": 19.911,
+   "end": 21.084
+  },
+  {
+   "scene": 4,
+   "start": 21.934,
+   "end": 26.051
+  },
+  {
+   "scene": 4,
+   "start": 26.371,
+   "end": 30.126
+  },
+  {
+   "scene": 5,
+   "start": 30.976,
+   "end": 32.64
+  },
+  {
+   "scene": 5,
+   "start": 32.96,
+   "end": 35.861
+  },
+  {
+   "scene": 6,
+   "start": 36.711,
+   "end": 42.237
+  },
+  {
+   "scene": 6,
+   "start": 42.557,
+   "end": 45.842
+  },
+  {
+   "scene": 7,
+   "start": 46.692,
+   "end": 48.548
+  },
+  {
+   "scene": 7,
+   "start": 48.868,
+   "end": 51.684
+  }
+ ],
+ "chunks": [
+  {
+   "scene": 1,
+   "start": 0.12,
+   "end": 4.963,
+   "text": "The most subscribed YouTuber on Earth started as a thirteen year old that nobody watched."
+  },
+  {
+   "scene": 1,
+   "start": 5.283,
+   "end": 6.904,
+   "text": "This is how MrBeast was made."
+  },
+  {
+   "scene": 2,
+   "start": 7.754,
+   "end": 13.258,
+   "text": "In 2012, Jimmy Donaldson uploaded his first video, as MrBeast6000."
+  },
+  {
+   "scene": 2,
+   "start": 13.578,
+   "end": 16.287,
+   "text": "Gaming videos. A cheap setup. Almost no views."
+  },
+  {
+   "scene": 3,
+   "start": 17.137,
+   "end": 19.591,
+   "text": "For five years, he studied what made people click."
+  },
+  {
+   "scene": 3,
+   "start": 19.911,
+   "end": 21.084,
+   "text": "Most people would have quit."
+  },
+  {
+   "scene": 4,
+   "start": 21.934,
+   "end": 26.051,
+   "text": "Then, in January 2017, he tried something ridiculous."
+  },
+  {
+   "scene": 4,
+   "start": 26.371,
+   "end": 30.126,
+   "text": "He counted to one hundred thousand, on camera, for over forty hours."
+  },
+  {
+   "scene": 5,
+   "start": 30.976,
+   "end": 32.64,
+   "text": "Five million views in five days."
+  },
+  {
+   "scene": 5,
+   "start": 32.96,
+   "end": 35.861,
+   "text": "So he went bigger. Giving away money. Huge challenges."
+  },
+  {
+   "scene": 6,
+   "start": 36.711,
+   "end": 42.237,
+   "text": "In June 2024, he passed T-Series to become the most subscribed channel on YouTube."
+  },
+  {
+   "scene": 6,
+   "start": 42.557,
+   "end": 45.842,
+   "text": "Today, he has over five hundred twenty eight million subscribers."
+  },
+  {
+   "scene": 7,
+   "start": 46.692,
+   "end": 48.548,
+   "text": "The secret? He never stopped uploading."
+  },
+  {
+   "scene": 7,
+   "start": 48.868,
+   "end": 51.684,
+   "text": "Five years of nobody watching. Then, the whole world."
+  }
+ ]
+}

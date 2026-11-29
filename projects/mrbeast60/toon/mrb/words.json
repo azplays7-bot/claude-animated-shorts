@@ -1,0 +1,716 @@
+[
+{
+"start": 0.0,
+"end": 0.24,
+"text": "THE",
+"emph": false
+},
+{
+"start": 0.24,
+"end": 0.44,
+"text": "MOST",
+"emph": false
+},
+{
+"start": 0.44,
+"end": 1.08,
+"text": "SUBSCRIBED",
+"emph": true
+},
+{
+"start": 1.08,
+"end": 1.52,
+"text": "YOUTUBER",
+"emph": false
+},
+{
+"start": 1.52,
+"end": 1.76,
+"text": "ON",
+"emph": false
+},
+{
+"start": 1.76,
+"end": 2.0,
+"text": "EARTH",
+"emph": false
+},
+{
+"start": 2.0,
+"end": 2.36,
+"text": "STARTED",
+"emph": false
+},
+{
+"start": 2.36,
+"end": 2.62,
+"text": "AS",
+"emph": false
+},
+{
+"start": 2.62,
+"end": 2.76,
+"text": "A",
+"emph": false
+},
+{
+"start": 2.76,
+"end": 3.2,
+"text": "THIRTEEN",
+"emph": false
+},
+{
+"start": 3.2,
+"end": 3.4,
+"text": "YEAR",
+"emph": false
+},
+{
+"start": 3.4,
+"end": 3.66,
+"text": "OLD",
+"emph": false
+},
+{
+"start": 3.66,
+"end": 3.92,
+"text": "THAT",
+"emph": false
+},
+{
+"start": 3.92,
+"end": 4.28,
+"text": "NOBODY",
+"emph": true
+},
+{
+"start": 4.28,
+"end": 4.76,
+"text": "WATCHED",
+"emph": false
+},
+{
+"start": 5.34,
+"end": 5.42,
+"text": "THIS",
+"emph": false
+},
+{
+"start": 5.46,
+"end": 5.56,
+"text": "IS",
+"emph": false
+},
+{
+"start": 5.58,
+"end": 5.72,
+"text": "HOW",
+"emph": false
+},
+{
+"start": 5.72,
+"end": 6.22,
+"text": "MRBEAST",
+"emph": true
+},
+{
+"start": 6.22,
+"end": 6.44,
+"text": "WAS",
+"emph": false
+},
+{
+"start": 6.44,
+"end": 6.74,
+"text": "MADE",
+"emph": false
+},
+{
+"start": 7.8,
+"end": 7.88,
+"text": "IN",
+"emph": false
+},
+{
+"start": 7.92,
+"end": 8.72,
+"text": "2012",
+"emph": false
+},
+{
+"start": 9.0,
+"end": 9.22,
+"text": "JIMMY",
+"emph": false
+},
+{
+"start": 9.22,
+"end": 9.82,
+"text": "DONALDSON",
+"emph": false
+},
+{
+"start": 9.82,
+"end": 10.24,
+"text": "UPLOADED",
+"emph": false
+},
+{
+"start": 10.24,
+"end": 10.5,
+"text": "HIS",
+"emph": false
+},
+{
+"start": 10.5,
+"end": 10.76,
+"text": "FIRST",
+"emph": false
+},
+{
+"start": 10.76,
+"end": 11.16,
+"text": "VIDEO",
+"emph": false
+},
+{
+"start": 11.16,
+"end": 11.56,
+"text": "AS",
+"emph": false
+},
+{
+"start": 11.56,
+"end": 12.16,
+"text": "MRBEAST6000",
+"emph": true
+},
+{
+"start": 13.64,
+"end": 13.82,
+"text": "GAMING",
+"emph": false
+},
+{
+"start": 13.82,
+"end": 14.16,
+"text": "VIDEOS",
+"emph": false
+},
+{
+"start": 14.44,
+"end": 14.5,
+"text": "A",
+"emph": false
+},
+{
+"start": 14.56,
+"end": 14.72,
+"text": "CHEAP",
+"emph": false
+},
+{
+"start": 14.72,
+"end": 15.02,
+"text": "SETUP",
+"emph": false
+},
+{
+"start": 15.28,
+"end": 15.5,
+"text": "ALMOST",
+"emph": false
+},
+{
+"start": 15.5,
+"end": 15.76,
+"text": "NO",
+"emph": false
+},
+{
+"start": 15.76,
+"end": 16.02,
+"text": "VIEWS",
+"emph": false
+},
+{
+"start": 17.12,
+"end": 17.24,
+"text": "FOR",
+"emph": false
+},
+{
+"start": 17.24,
+"end": 17.48,
+"text": "FIVE",
+"emph": true
+},
+{
+"start": 17.48,
+"end": 17.8,
+"text": "YEARS",
+"emph": true
+},
+{
+"start": 17.8,
+"end": 18.04,
+"text": "HE",
+"emph": false
+},
+{
+"start": 18.04,
+"end": 18.32,
+"text": "STUDIED",
+"emph": false
+},
+{
+"start": 18.32,
+"end": 18.58,
+"text": "WHAT",
+"emph": false
+},
+{
+"start": 18.58,
+"end": 18.76,
+"text": "MADE",
+"emph": false
+},
+{
+"start": 18.76,
+"end": 19.12,
+"text": "PEOPLE",
+"emph": false
+},
+{
+"start": 19.12,
+"end": 19.42,
+"text": "CLICK",
+"emph": true
+},
+{
+"start": 19.96,
+"end": 20.1,
+"text": "MOST",
+"emph": false
+},
+{
+"start": 20.1,
+"end": 20.36,
+"text": "PEOPLE",
+"emph": false
+},
+{
+"start": 20.36,
+"end": 20.56,
+"text": "WOULD",
+"emph": false
+},
+{
+"start": 20.56,
+"end": 20.64,
+"text": "HAVE",
+"emph": false
+},
+{
+"start": 20.68,
+"end": 20.88,
+"text": "QUIT",
+"emph": true
+},
+{
+"start": 21.94,
+"end": 22.16,
+"text": "THEN",
+"emph": false
+},
+{
+"start": 22.24,
+"end": 22.42,
+"text": "IN",
+"emph": false
+},
+{
+"start": 22.42,
+"end": 22.84,
+"text": "JANUARY",
+"emph": false
+},
+{
+"start": 22.84,
+"end": 23.82,
+"text": "2017",
+"emph": false
+},
+{
+"start": 24.36,
+"end": 24.54,
+"text": "HE",
+"emph": false
+},
+{
+"start": 24.54,
+"end": 24.8,
+"text": "TRIED",
+"emph": false
+},
+{
+"start": 24.8,
+"end": 25.2,
+"text": "SOMETHING",
+"emph": false
+},
+{
+"start": 25.2,
+"end": 25.68,
+"text": "RIDICULOUS",
+"emph": true
+},
+{
+"start": 25.68,
+"end": 26.24,
+"text": "HE",
+"emph": false
+},
+{
+"start": 26.24,
+"end": 26.7,
+"text": "COUNTED",
+"emph": false
+},
+{
+"start": 26.7,
+"end": 26.96,
+"text": "TO",
+"emph": false
+},
+{
+"start": 26.96,
+"end": 27.98,
+"text": "100,000",
+"emph": true
+},
+{
+"start": 27.98,
+"end": 28.26,
+"text": "ON",
+"emph": false
+},
+{
+"start": 28.26,
+"end": 28.62,
+"text": "CAMERA",
+"emph": false
+},
+{
+"start": 28.62,
+"end": 29.0,
+"text": "FOR",
+"emph": false
+},
+{
+"start": 29.0,
+"end": 29.24,
+"text": "OVER",
+"emph": false
+},
+{
+"start": 29.24,
+"end": 29.98,
+"text": "40 HOURS",
+"emph": true
+},
+{
+"start": 31.0,
+"end": 31.42,
+"text": "5 MILLION",
+"emph": true
+},
+{
+"start": 31.42,
+"end": 31.7,
+"text": "VIEWS",
+"emph": false
+},
+{
+"start": 31.7,
+"end": 31.88,
+"text": "IN",
+"emph": false
+},
+{
+"start": 31.88,
+"end": 32.1,
+"text": "FIVE",
+"emph": true
+},
+{
+"start": 32.1,
+"end": 32.42,
+"text": "DAYS",
+"emph": false
+},
+{
+"start": 32.92,
+"end": 33.08,
+"text": "SO",
+"emph": false
+},
+{
+"start": 33.08,
+"end": 33.18,
+"text": "HE",
+"emph": false
+},
+{
+"start": 33.2,
+"end": 33.36,
+"text": "WENT",
+"emph": false
+},
+{
+"start": 33.36,
+"end": 33.66,
+"text": "BIGGER",
+"emph": true
+},
+{
+"start": 33.74,
+"end": 33.92,
+"text": "GIVING",
+"emph": false
+},
+{
+"start": 33.92,
+"end": 34.2,
+"text": "AWAY",
+"emph": false
+},
+{
+"start": 34.2,
+"end": 34.54,
+"text": "MONEY",
+"emph": true
+},
+{
+"start": 34.98,
+"end": 34.98,
+"text": "HUGE",
+"emph": false
+},
+{
+"start": 35.1,
+"end": 35.52,
+"text": "CHALLENGES",
+"emph": true
+},
+{
+"start": 36.62,
+"end": 36.84,
+"text": "IN",
+"emph": false
+},
+{
+"start": 36.84,
+"end": 37.08,
+"text": "JUNE",
+"emph": false
+},
+{
+"start": 37.08,
+"end": 38.04,
+"text": "2024",
+"emph": false
+},
+{
+"start": 38.6,
+"end": 38.68,
+"text": "HE",
+"emph": false
+},
+{
+"start": 38.72,
+"end": 38.98,
+"text": "PASSED",
+"emph": false
+},
+{
+"start": 38.98,
+"end": 39.24,
+"text": "T-SERIES",
+"emph": true
+},
+{
+"start": 39.42,
+"end": 39.74,
+"text": "TO",
+"emph": false
+},
+{
+"start": 39.74,
+"end": 40.0,
+"text": "BECOME",
+"emph": false
+},
+{
+"start": 40.0,
+"end": 40.16,
+"text": "THE",
+"emph": false
+},
+{
+"start": 40.16,
+"end": 40.32,
+"text": "MOST",
+"emph": false
+},
+{
+"start": 40.32,
+"end": 40.88,
+"text": "SUBSCRIBED",
+"emph": true
+},
+{
+"start": 40.88,
+"end": 41.32,
+"text": "CHANNEL",
+"emph": false
+},
+{
+"start": 41.32,
+"end": 41.64,
+"text": "ON",
+"emph": false
+},
+{
+"start": 41.64,
+"end": 41.82,
+"text": "YOUTUBE",
+"emph": false
+},
+{
+"start": 42.6,
+"end": 42.82,
+"text": "TODAY",
+"emph": false
+},
+{
+"start": 43.04,
+"end": 43.14,
+"text": "HE",
+"emph": false
+},
+{
+"start": 43.16,
+"end": 43.28,
+"text": "HAS",
+"emph": false
+},
+{
+"start": 43.28,
+"end": 43.54,
+"text": "OVER",
+"emph": false
+},
+{
+"start": 43.54,
+"end": 44.9,
+"text": "528 MILLION",
+"emph": true
+},
+{
+"start": 44.9,
+"end": 45.44,
+"text": "SUBSCRIBERS",
+"emph": true
+},
+{
+"start": 46.56,
+"end": 46.84,
+"text": "THE",
+"emph": false
+},
+{
+"start": 46.84,
+"end": 47.1,
+"text": "SECRET",
+"emph": true
+},
+{
+"start": 47.1,
+"end": 47.38,
+"text": "HE",
+"emph": false
+},
+{
+"start": 47.38,
+"end": 47.6,
+"text": "NEVER",
+"emph": false
+},
+{
+"start": 47.6,
+"end": 47.9,
+"text": "STOPPED",
+"emph": false
+},
+{
+"start": 47.9,
+"end": 48.36,
+"text": "UPLOADING",
+"emph": true
+},
+{
+"start": 48.88,
+"end": 49.08,
+"text": "FIVE",
+"emph": true
+},
+{
+"start": 49.08,
+"end": 49.3,
+"text": "YEARS",
+"emph": true
+},
+{
+"start": 49.3,
+"end": 49.48,
+"text": "OF",
+"emph": false
+},
+{
+"start": 49.48,
+"end": 49.78,
+"text": "NOBODY",
+"emph": true
+},
+{
+"start": 49.78,
+"end": 50.24,
+"text": "WATCHING",
+"emph": false
+},
+{
+"start": 50.58,
+"end": 50.76,
+"text": "THEN",
+"emph": false
+},
+{
+"start": 50.76,
+"end": 50.96,
+"text": "THE",
+"emph": false
+},
+{
+"start": 50.96,
+"end": 51.18,
+"text": "WHOLE",
+"emph": false
+},
+{
+"start": 51.18,
+"end": 51.5,
+"text": "WORLD",
+"emph": true
+}
+]
